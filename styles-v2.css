@@ -61,6 +61,7 @@ nav a[aria-current="location"] { color:var(--accent); }
 .archive .archive-entry .venue { margin:0 !important; line-height:1; }
 .archive-city { margin:5px 0 0; color:var(--ink); font-family:"DM Sans",sans-serif; font-size:13px; font-weight:500; letter-spacing:.08em; line-height:1.3; }
 .concert-detail p { margin:0 0 5px; }
+#upcoming-concert-list > .concert-detail + .concert-detail { margin-top:clamp(24px, 3.2vw, 40px); }
 .concert-list { max-width:620px; }
 .concert-list + .concert-list { margin-top:76px; }
 .concert-subtitle { margin:0 0 30px; color:var(--muted); font-family:"Barlow Condensed", Impact, sans-serif; font-size:22px; letter-spacing:.1em; }
