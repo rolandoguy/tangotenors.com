@@ -139,6 +139,19 @@
     }
   };
 
+  const renderPressUpcoming = upcoming => {
+    const section = document.getElementById("press-upcoming");
+    if (!section) return;
+    section.hidden = !upcoming.length;
+    document.getElementById("press-upcoming-title").textContent = text.upcoming;
+    document.getElementById("press-upcoming-main").href = language === "de" ? "/#concert" : "/en/#concert";
+    document.getElementById("press-upcoming-list").innerHTML = upcoming.map(event => {
+      const time = [formatTime(event), text.timeSuffix].filter(Boolean).join(" ");
+      const dateTime = event.startDate || eventDate(event);
+      return `<li><time datetime="${esc(dateTime)}">${esc(formatDate(event))}${formatTime(event) ? ` · ${esc(time)}` : ""}</time><span>${esc(event.venue)}</span></li>`;
+    }).join("");
+  };
+
   const updateStructuredData = upcoming => {
     const data = {
       "@context": "https://schema.org", "@type": "MusicGroup", name: text.groupName,
@@ -177,6 +190,7 @@
     }
     renderHero(snapshot.upcoming[0]);
     renderPressNext(snapshot.upcoming[0]);
+    renderPressUpcoming(snapshot.upcoming);
     updateStructuredData(snapshot.upcoming);
   };
   update(true);

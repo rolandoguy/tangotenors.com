@@ -83,5 +83,121 @@ window.TANGO_EVENTS = [
       { name: { de: "Reservierung", en: "Reservation" }, price: "25" },
       { name: { de: "Ermäßigt", en: "Reduced" }, price: "15" }
     ]
+  },
+  {
+    "id": "claerchens-ballhaus-2027-03-21",
+    "name": {
+      "de": "Tango Tenors im Clärchens Ballhaus",
+      "en": "Tango Tenors at Clärchens Ballhaus"
+    },
+    "venue": "Clärchens Ballhaus · Spiegelsaal",
+    "city": "Berlin",
+    "address": [
+      "Auguststraße 24/25",
+      "10115 Berlin"
+    ],
+    "locationLabel": {
+      "de": "BERLIN · AUGUSTSTRASSE 24/25",
+      "en": "BERLIN · AUGUSTSTRASSE 24/25"
+    },
+    "date": "2027-03-21",
+    "dateLabel": {
+      "de": "21. MÄRZ 2027",
+      "en": "21 MARCH 2027"
+    },
+    "weekdayLabel": {
+      "de": "SONNTAG",
+      "en": "SUNDAY"
+    },
+    "startDate": "2027-03-21T20:00:00+01:00",
+    "time": "20:00",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10115+Berlin"
+  },
+  {
+    "id": "claerchens-ballhaus-2027-06-06",
+    "name": {
+      "de": "Tango Tenors im Clärchens Ballhaus",
+      "en": "Tango Tenors at Clärchens Ballhaus"
+    },
+    "venue": "Clärchens Ballhaus · Spiegelsaal",
+    "city": "Berlin",
+    "address": [
+      "Auguststraße 24/25",
+      "10115 Berlin"
+    ],
+    "locationLabel": {
+      "de": "BERLIN · AUGUSTSTRASSE 24/25",
+      "en": "BERLIN · AUGUSTSTRASSE 24/25"
+    },
+    "date": "2027-06-06",
+    "dateLabel": {
+      "de": "6. JUNI 2027",
+      "en": "6 JUNE 2027"
+    },
+    "weekdayLabel": {
+      "de": "SONNTAG",
+      "en": "SUNDAY"
+    },
+    "startDate": "2027-06-06T20:00:00+02:00",
+    "time": "20:00",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10115+Berlin"
+  },
+  {
+    "id": "claerchens-ballhaus-2027-09-05",
+    "name": {
+      "de": "Tango Tenors im Clärchens Ballhaus",
+      "en": "Tango Tenors at Clärchens Ballhaus"
+    },
+    "venue": "Clärchens Ballhaus · Spiegelsaal",
+    "city": "Berlin",
+    "address": [
+      "Auguststraße 24/25",
+      "10115 Berlin"
+    ],
+    "locationLabel": {
+      "de": "BERLIN · AUGUSTSTRASSE 24/25",
+      "en": "BERLIN · AUGUSTSTRASSE 24/25"
+    },
+    "date": "2027-09-05",
+    "dateLabel": {
+      "de": "5. SEPTEMBER 2027",
+      "en": "5 SEPTEMBER 2027"
+    },
+    "weekdayLabel": {
+      "de": "SONNTAG",
+      "en": "SUNDAY"
+    },
+    "startDate": "2027-09-05T20:00:00+02:00",
+    "time": "20:00",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10115+Berlin"
+  },
+  {
+    "id": "claerchens-ballhaus-2027-12-05",
+    "name": {
+      "de": "Tango Tenors im Clärchens Ballhaus",
+      "en": "Tango Tenors at Clärchens Ballhaus"
+    },
+    "venue": "Clärchens Ballhaus · Spiegelsaal",
+    "city": "Berlin",
+    "address": [
+      "Auguststraße 24/25",
+      "10115 Berlin"
+    ],
+    "locationLabel": {
+      "de": "BERLIN · AUGUSTSTRASSE 24/25",
+      "en": "BERLIN · AUGUSTSTRASSE 24/25"
+    },
+    "date": "2027-12-05",
+    "dateLabel": {
+      "de": "5. DEZEMBER 2027",
+      "en": "5 DECEMBER 2027"
+    },
+    "weekdayLabel": {
+      "de": "SONNTAG",
+      "en": "SUNDAY"
+    },
+    "startDate": "2027-12-05T20:00:00+01:00",
+    "time": "20:00",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10115+Berlin"
   }
 ];

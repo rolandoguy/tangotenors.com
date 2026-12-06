@@ -16,7 +16,7 @@ const events = [
 const instant = value => Date.parse(value);
 
 test("the canonical source includes only Tango Tenors concerts", () => {
-  assert.equal(source.window.TANGO_EVENTS.length, 3);
+  assert.equal(byId.size, source.window.TANGO_EVENTS.length);
   assert.ok(source.window.TANGO_EVENTS.every(event => event.name.en.includes("Tango Tenors")));
   assert.ok(source.window.TANGO_EVENTS.every(event => !JSON.stringify(event).includes("Pasiones del Sur")));
 });
@@ -88,4 +88,20 @@ test("next transition schedules the estimated finish", () => {
 test("date-only transition uses Berlin midnight after the event date", () => {
   assert.equal(calendar.nextTransition([events[0]], instant("2026-09-06T10:00:00Z"), settings), instant("2026-09-06T22:00:00Z"));
   assert.equal(calendar.nextTransition([{ id: "future", date: "2026-12-06" }], instant("2026-10-24T12:00:00Z"), settings), instant("2026-12-06T23:00:00Z"));
+});
+
+test("the four 2027 Spiegelsaal concerts are Sundays at 20:00 Berlin time, without ticket links", () => {
+  const dates = ["2027-03-21","2027-06-06","2027-09-05","2027-12-05"];
+  const formatter = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Berlin", weekday: "long", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  });
+  const { upcoming } = calendar.classify(source.window.TANGO_EVENTS, instant("2026-12-07T10:00:00Z"), settings);
+  assert.deepEqual(Array.from(upcoming, event => event.date), dates);
+  for (const event of upcoming) {
+    assert.equal(event.venue, "Clärchens Ballhaus · Spiegelsaal");
+    assert.equal(formatter.format(new Date(event.startDate)), "Sunday 20:00");
+    assert.equal(event.time, "20:00");
+    assert.equal(calendar.ticketUrlFor(event, "de"), "");
+    assert.equal(calendar.ticketUrlFor(event, "en"), "");
+  }
 });
