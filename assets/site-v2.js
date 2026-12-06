@@ -45,7 +45,6 @@
   };
   const upcomingList = document.getElementById("upcoming-concert-list");
   const archiveList = document.getElementById("concert-list");
-  const concertBookingLink = document.querySelector(".concert-booking-link");
   const heroCta = document.getElementById("upcoming-concert-cta");
   const hero = heroCta?.closest(".hero");
   const pressNext = document.getElementById("press-next-performance");
@@ -178,16 +177,6 @@
     previousState = state;
     renderEvents(upcomingList, snapshot.upcoming, text.upcoming);
     renderEvents(archiveList, snapshot.archived, text.archive, true);
-    if (concertBookingLink) {
-      const nextTicketEvent = snapshot.upcoming.find(event => event.ticketUrl);
-      concertBookingLink.hidden = !nextTicketEvent;
-      if (nextTicketEvent) {
-        concertBookingLink.href = calendar.ticketUrlFor(nextTicketEvent, language);
-        concertBookingLink.textContent = `${language === "de" ? "TICKETS RESERVIEREN · " : "BOOK TICKETS · "}${formatDate(nextTicketEvent)} ↗`;
-        concertBookingLink.target = "_blank";
-        concertBookingLink.rel = "noopener noreferrer";
-      }
-    }
     renderHero(snapshot.upcoming[0]);
     renderPressNext(snapshot.upcoming[0]);
     renderPressUpcoming(snapshot.upcoming);
