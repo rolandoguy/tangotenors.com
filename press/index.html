@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=DM+Sans:wght@400;500&amp;family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../styles-v2.css?v=3" />
-    <link rel="stylesheet" href="press.css?v=2" />
+    <link rel="stylesheet" href="press.css?v=3" />
     <script>
       try {
         const saved = localStorage.getItem("tt-language");
@@ -53,6 +53,14 @@
           <p class="eyebrow">PRESS KIT</p>
           <h1 id="press-title">TANGO<br /><span>TENORS</span></h1>
           <p class="press-route">Buenos Aires · Napoli · Berlin</p>
+          <section class="press-upcoming" id="press-upcoming" aria-labelledby="press-upcoming-title" hidden>
+            <h2 class="eyebrow" id="press-upcoming-title"></h2>
+            <ul id="press-upcoming-list"></ul>
+            <a id="press-upcoming-main" href="/#concert">
+              <span class="lang lang-de">Alle Konzertdetails</span><span class="lang lang-en">All concert details</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </section>
           <div class="press-actions" aria-label="Press kit shortcuts">
             <a class="press-button press-button-primary" href="#official-trailer">
               <span class="lang lang-de">Video ansehen</span><span class="lang lang-en">Watch Video</span>
@@ -251,10 +259,10 @@
       <p>© 2026 Tango Tenors</p>
       <div><a href="/">Home</a><a href="/press/">Press</a><a href="/anti-spam/">Anti-Spam Policy</a><a href="https://instagram.com/tangotenors" target="_blank" rel="noreferrer">Instagram</a></div>
     </footer>
-    <script src="/assets/events-v2.js?v=4"></script>
+    <script src="/assets/events-v2.js?v=5"></script>
     <script src="/assets/concert-calendar.js?v=2"></script>
     <script src="press.js?v=2"></script>
-    <script src="/assets/site-v2.js?v=6"></script>
+    <script src="/assets/site-v2.js?v=28"></script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="e11b9734-0ce4-437f-9506-48ca1f1b64d3"></script>
     <script defer src="/assets/analytics.js?v=1"></script>
   </body>
