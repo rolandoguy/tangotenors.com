@@ -27,16 +27,24 @@
     ...(event.address?.length > 1 ? { streetAddress: event.address[0], postalCode: event.address[1].split(" ")[0], addressLocality: "Berlin" } : { addressLocality: "Berlin" }),
     addressCountry: "DE"
   });
+  const renderArchiveLinks = event => {
+    const links = (event.archiveLinks || []).filter(link => typeof link?.url === "string" && link.url.startsWith("https://"));
+    return links.length ? `<ul class="concert-description">${links.map(link =>
+      `<li><a href="${esc(link.url)}">${esc(link.label)}</a></li>`
+    ).join("")}</ul>` : "";
+  };
   const renderEvents = (target, items, heading, archived = false) => {
     if (!target) return;
     target.innerHTML = items.length ? `${heading ? `<h2 class="concert-subtitle">${esc(heading)}</h2>` : ""}${items.map(event => `
       <article class="concert-detail${archived ? " archive-entry" : ""}" id="${esc(event.id)}">
         <p class="concert-date">${esc(formatDate(event))}</p>
         ${archived
-          ? `<p class="venue">${esc(event.venue).toLocaleUpperCase(language)}</p>${event.city ? `<p class="archive-city">${esc(event.city).toLocaleUpperCase(language)}</p>` : ""}`
+          ? `<p class="venue">${esc(event.venue).toLocaleUpperCase(language)}</p>${event.city ? `<p class="archive-city">${esc(event.city).toLocaleUpperCase(language)}</p>` : ""}${renderArchiveLinks(event)}`
           : `${formatTime(event) ? `<p class="concert-time">${esc(formatTime(event))}</p>` : ""}
             <p class="venue">${esc(event.venue).toLocaleUpperCase(language)}<br />${(event.address || []).map(esc).join("<br />").toLocaleUpperCase(language)}</p>
             ${event.description?.[language] ? `<p class="concert-description">${esc(event.description[language])}</p>` : ""}
+            ${language === "de" && event.description?.es && event.description?.en ? `<p class="concert-description" lang="en">${esc(event.description.en)}</p>` : ""}
+            ${event.description?.es ? `<p class="concert-description" lang="es">${esc(event.description.es)}</p>` : ""}
             ${event.accessibility?.[language] ? `<p class="concert-accessibility">${esc(event.accessibility[language])}</p>` : ""}
             ${event.mapUrl ? `<a class="concert-map-link" data-outbound="maps" href="${esc(event.mapUrl)}" target="_blank" rel="noopener noreferrer">${esc(text.map)} <span aria-hidden="true">↗</span></a>` : ""}
             ${event.price?.[language] ? `<p class="ticket-price">${esc(event.price[language]).replace("\n", "<br />")}</p>` : ""}
