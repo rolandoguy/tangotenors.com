@@ -58,9 +58,13 @@ window.TANGO_EVENTS = [
     },
     venue: "Clärchens Ballhaus",
     city: "Berlin",
-    address: ["Auguststraße 24/25", "10115 Berlin"],
+    address: ["Auguststraße 24/25", "10117 Berlin"],
     accessibility: { de: "Im Spiegelsaal · 1. Etage · nicht barrierefrei", en: "Mirror Hall · 1st floor · not wheelchair accessible" },
     locationLabel: { de: "BERLIN · AUGUSTSTRASSE 24/25", en: "BERLIN · AUGUSTSTRASSE 24/25" },
+    archiveLinks: [
+      { label: "Tango Tenors · Instagram", url: "https://www.instagram.com/tangotenors/" },
+      { label: "Rolando Guy", url: "https://rolandoguy.com/" }
+    ],
     date: "2026-12-06",
     dateLabel: { de: "6. DEZEMBER 2026", en: "6 DECEMBER 2026" },
     weekdayLabel: { de: "SONNTAG", en: "SUNDAY" },
@@ -69,7 +73,7 @@ window.TANGO_EVENTS = [
     durationLabel: { de: "20:00–22:00", en: "8:00–10:00 pm" },
     ticketUrl: "https://www.yesticket.org/event/en/tango-tenors-06-12-26/",
     ticketLabel: { de: "TICKETS RESERVIEREN", en: "BOOK TICKETS" },
-    mapUrl: "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10115+Berlin",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10117+Berlin",
     invitation: { de: "EIN ABEND ZWISCHEN BUENOS AIRES, NEAPEL UND BERLIN", en: "AN EVENING BETWEEN BUENOS AIRES, NAPLES AND BERLIN" },
     description: {
       de: "Tango Tenors im Spiegelsaal von Clärchens Ballhaus: Rolando Guy und Gastón Efficace verbinden argentinischen Tango, neapolitanische Lieder und die italienische Gesangstradition – mit Musik von Gardel und Piazzolla, neapolitanischen Canzoni und bekannten Opernmomenten.",
@@ -94,7 +98,7 @@ window.TANGO_EVENTS = [
     "city": "Berlin",
     "address": [
       "Auguststraße 24/25",
-      "10115 Berlin"
+      "10117 Berlin"
     ],
     "locationLabel": {
       "de": "BERLIN · AUGUSTSTRASSE 24/25",
@@ -111,7 +115,12 @@ window.TANGO_EVENTS = [
     },
     "startDate": "2027-03-21T20:00:00+01:00",
     "time": "20:00",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10115+Berlin"
+    "description": {
+      "de": "Zwei Tenöre und ein Klavier: argentinischer Tango und italienische Lieder in Berlin.",
+      "en": "Tango Tenors are two tenors and one piano: Argentine tango and Italian canzone in Berlin. Next concert: Sunday 21 March 2027, 8 pm, Clärchens Ballhaus, Spiegelsaal, Auguststraße 24/25, 10117 Berlin.",
+      "es": "Tango Tenors son dos tenores y un piano: tango argentino y canzone italiana en Berlín. Próximo concierto: domingo 21 de marzo de 2027, 20:00, Clärchens Ballhaus, Spiegelsaal, Auguststraße 24/25, 10117 Berlin."
+    },
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10117+Berlin"
   },
   {
     "id": "claerchens-ballhaus-2027-06-06",
@@ -123,7 +132,7 @@ window.TANGO_EVENTS = [
     "city": "Berlin",
     "address": [
       "Auguststraße 24/25",
-      "10115 Berlin"
+      "10117 Berlin"
     ],
     "locationLabel": {
       "de": "BERLIN · AUGUSTSTRASSE 24/25",
@@ -140,7 +149,7 @@ window.TANGO_EVENTS = [
     },
     "startDate": "2027-06-06T20:00:00+02:00",
     "time": "20:00",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10115+Berlin"
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10117+Berlin"
   },
   {
     "id": "claerchens-ballhaus-2027-09-05",
@@ -152,7 +161,7 @@ window.TANGO_EVENTS = [
     "city": "Berlin",
     "address": [
       "Auguststraße 24/25",
-      "10115 Berlin"
+      "10117 Berlin"
     ],
     "locationLabel": {
       "de": "BERLIN · AUGUSTSTRASSE 24/25",
@@ -169,7 +178,7 @@ window.TANGO_EVENTS = [
     },
     "startDate": "2027-09-05T20:00:00+02:00",
     "time": "20:00",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10115+Berlin"
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10117+Berlin"
   },
   {
     "id": "claerchens-ballhaus-2027-12-05",
@@ -181,7 +190,7 @@ window.TANGO_EVENTS = [
     "city": "Berlin",
     "address": [
       "Auguststraße 24/25",
-      "10115 Berlin"
+      "10117 Berlin"
     ],
     "locationLabel": {
       "de": "BERLIN · AUGUSTSTRASSE 24/25",
@@ -198,6 +207,6 @@ window.TANGO_EVENTS = [
     },
     "startDate": "2027-12-05T20:00:00+01:00",
     "time": "20:00",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10115+Berlin"
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10117+Berlin"
   }
 ];
