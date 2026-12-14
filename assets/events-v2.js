@@ -61,10 +61,6 @@ window.TANGO_EVENTS = [
     address: ["Auguststraße 24/25", "10117 Berlin"],
     accessibility: { de: "Im Spiegelsaal · 1. Etage · nicht barrierefrei", en: "Mirror Hall · 1st floor · not wheelchair accessible" },
     locationLabel: { de: "BERLIN · AUGUSTSTRASSE 24/25", en: "BERLIN · AUGUSTSTRASSE 24/25" },
-    archiveLinks: [
-      { label: "Tango Tenors · Instagram", url: "https://www.instagram.com/tangotenors/" },
-      { label: "Rolando Guy", url: "https://rolandoguy.com/" }
-    ],
     date: "2026-12-06",
     dateLabel: { de: "6. DEZEMBER 2026", en: "6 DECEMBER 2026" },
     weekdayLabel: { de: "SONNTAG", en: "SUNDAY" },
