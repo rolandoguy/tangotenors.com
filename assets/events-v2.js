@@ -111,6 +111,8 @@ window.TANGO_EVENTS = [
     },
     "startDate": "2027-03-21T20:00:00+01:00",
     "time": "20:00",
+    "ticketUrl": "https://www.yesticket.org/event/de/tango-tenors-21-03-27/",
+    "ticketLabel": { "de": "TICKETS RESERVIEREN", "en": "BOOK TICKETS" },
     "description": {
       "de": "Zwei Tenöre und ein Klavier: argentinischer Tango und italienische Lieder in Berlin.",
       "en": "Tango Tenors are two tenors and one piano: Argentine tango and Italian canzone in Berlin. Next concert: Sunday 21 March 2027, 8 pm, Clärchens Ballhaus, Spiegelsaal, Auguststraße 24/25, 10117 Berlin.",
@@ -145,6 +147,8 @@ window.TANGO_EVENTS = [
     },
     "startDate": "2027-06-06T20:00:00+02:00",
     "time": "20:00",
+    "ticketUrl": "https://www.yesticket.org/event/de/tango-tenors-06-06-27/",
+    "ticketLabel": { "de": "TICKETS RESERVIEREN", "en": "BOOK TICKETS" },
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10117+Berlin"
   },
   {
@@ -174,6 +178,8 @@ window.TANGO_EVENTS = [
     },
     "startDate": "2027-09-05T20:00:00+02:00",
     "time": "20:00",
+    "ticketUrl": "https://www.yesticket.org/event/de/tango-tenors-05-09-27/",
+    "ticketLabel": { "de": "TICKETS RESERVIEREN", "en": "BOOK TICKETS" },
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10117+Berlin"
   },
   {
@@ -203,6 +209,8 @@ window.TANGO_EVENTS = [
     },
     "startDate": "2027-12-05T20:00:00+01:00",
     "time": "20:00",
+    "ticketUrl": "https://www.yesticket.org/event/de/tango-tenors-05-12-27/",
+    "ticketLabel": { "de": "TICKETS RESERVIEREN", "en": "BOOK TICKETS" },
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cl%C3%A4rchens+Ballhaus%2C+Auguststra%C3%9Fe+24%2F25%2C+10117+Berlin"
   }
 ];
