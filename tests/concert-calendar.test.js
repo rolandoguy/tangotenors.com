@@ -90,7 +90,7 @@ test("date-only transition uses Berlin midnight after the event date", () => {
   assert.equal(calendar.nextTransition([{ id: "future", date: "2026-12-06" }], instant("2026-10-24T12:00:00Z"), settings), instant("2026-12-06T23:00:00Z"));
 });
 
-test("the four 2027 Spiegelsaal concerts are Sundays at 20:00 Berlin time, without ticket links", () => {
+test("the four 2027 Spiegelsaal concerts are Sundays at 20:00 Berlin time, with localized YesTicket links", () => {
   const dates = ["2027-03-21","2027-06-06","2027-09-05","2027-12-05"];
   const formatter = new Intl.DateTimeFormat("en-GB", {
     timeZone: "Europe/Berlin", weekday: "long", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
@@ -101,7 +101,10 @@ test("the four 2027 Spiegelsaal concerts are Sundays at 20:00 Berlin time, witho
     assert.equal(event.venue, "Clärchens Ballhaus · Spiegelsaal");
     assert.equal(formatter.format(new Date(event.startDate)), "Sunday 20:00");
     assert.equal(event.time, "20:00");
-    assert.equal(calendar.ticketUrlFor(event, "de"), "");
-    assert.equal(calendar.ticketUrlFor(event, "en"), "");
+    const [year, month, day] = event.date.split("-");
+    for (const locale of ["de", "en"]) {
+      assert.equal(calendar.ticketUrlFor(event, locale),
+        `https://www.yesticket.org/event/${locale}/tango-tenors-${day}-${month}-${year.slice(2)}/`);
+    }
   }
 });
